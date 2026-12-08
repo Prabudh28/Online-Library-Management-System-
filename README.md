@@ -2,6 +2,8 @@
 
 Undergraduate project (2021). A PHP and MySQL web application for running a college library, with separate portals for students and librarians.
 
+**Credit:** built on the open-source [PHPGurukul](https://phpgurukul.com/) *Online Library Management System* project, which I set up and worked through as a learning exercise.
+
 > Archived: this is early academic work, kept for reference. For my current data and analytics work, see the pinned repositories on my [profile](https://github.com/Prabudh28).
 
 ## Features
